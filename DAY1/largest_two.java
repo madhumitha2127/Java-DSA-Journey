@@ -1,3 +1,4 @@
+package DAY1;
 import java.util.Scanner;
 public class largest_two {
     public static void main(String[] args){
